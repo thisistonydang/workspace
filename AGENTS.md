@@ -8,6 +8,7 @@ Agents are always started from this directory (`~/root/workspace`), not from ins
   - `repos/archive/`: old repos that are no longer used. Ignore this directory: don't search, read, or change anything in it unless the user asks.
   - `repos/work/`: work repos
   - `repos/personal/`: personal repos
+  - `repos/demos/`: demo projects for videos and tutorials
   - `repos/tmp/`: scratch and throwaway projects
 - Other top-level folders: not repos. Reference files kept here so agents have them as context.
 
