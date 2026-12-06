@@ -16,5 +16,5 @@ Agents are always started from this directory (`~/root/workspace`), not from ins
 - Each repo under `repos/` has its own Git history, its own dependencies, and possibly its own `AGENTS.md`/`CLAUDE.md`. Before working in a repo, read its instructions file and README.
 - Find out which repo a task is about. If that isn't clear, ask the user instead of guessing.
 - Run Git, package-manager, build, and test commands from inside the target repo (`cd repos/<group>/<repo> && ...`), not from the workspace root.
-- The workspace root is a Git repo too, but its `.gitignore` ignores everything except `AGENTS.md` and the `.gitignore` itself. Don't commit repo work to it.
+- The workspace root is a Git repo too, but its `.gitignore` ignores everything except `AGENTS.md`, `README.md`, `LICENSE` and the `.gitignore` itself. Don't commit repo work to it.
 - Tasks may span several repos. Keep changes scoped to the right repo, and say which repos you touched.
